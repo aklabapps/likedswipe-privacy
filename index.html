@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LikedSwipe Privacy Policy</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 48px 20px;
+        background: #0e0e10;
+        color: #ededed;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        line-height: 1.65;
+      }
+      main {
+        max-width: 680px;
+        margin: 0 auto;
+      }
+      h1 {
+        font-size: 28px;
+        font-weight: 500;
+        margin: 0 0 8px;
+      }
+      h2 {
+        font-size: 18px;
+        font-weight: 500;
+        margin: 28px 0 8px;
+      }
+      p, li {
+        color: #a1a1a6;
+        font-size: 15px;
+      }
+      a {
+        color: #ededed;
+      }
+      code {
+        background: #232325;
+        padding: 2px 6px;
+        border-radius: 4px;
+        font-size: 13px;
+        color: #ededed;
+      }
+      .meta {
+        font-size: 13px;
+        color: #85858b;
+        margin-bottom: 28px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>LikedSwipe Privacy Policy</h1>
+      <p class="meta">Last updated December 2026. Contact: <a href="mailto:aklab.app@gmail.com">aklab.app@gmail.com</a></p>
+
+      <p>
+        LikedSwipe is a Chrome extension for reviewing and cleaning your Spotify
+        Liked Songs.
+      </p>
+
+      <h2>What LikedSwipe collects</h2>
+      <p>
+        LikedSwipe doesn't run a server of its own. It doesn't collect, sell, or
+        send your browsing history, Spotify login details, Liked Songs library,
+        or unliked track history anywhere.
+      </p>
+
+      <h2>What stays on your browser</h2>
+      <p>Everything the extension saves lives locally in <code>chrome.storage.local</code>:</p>
+      <ul>
+        <li>How many songs you've unliked</li>
+        <li>Up to 500 recently unliked tracks, so you can find anything you removed by mistake</li>
+        <li>Your free unlike count (first 50 unlikes are free) and sound setting</li>
+        <li>A cached note of whether you've paid</li>
+      </ul>
+
+      <h2>Payments</h2>
+      <p>
+        If you buy the optional one-time payment for unlimited unlikes,
+        <a href="https://extensionpay.com/privacy">ExtensionPay</a> and
+        <a href="https://stripe.com/privacy">Stripe</a> handle checkout and
+        verify your purchase. LikedSwipe never sees or stores your card details.
+      </p>
+
+      <h2>Permissions</h2>
+      <ul>
+        <li><code>storage</code>: saves your stats, unliked history, settings, and payment status locally in Chrome.</li>
+        <li><code>https://open.spotify.com/*</code>: lets the extension load its review screen on <code>/collection/tracks</code>. Spotify moves between pages without doing a full reload, so Chrome requires matching the whole domain; the launcher hides everywhere else.</li>
+        <li><code>https://extensionpay.com/*</code>: detects when checkout or sign-in finishes on ExtensionPay so the extension unlocks automatically.</li>
+      </ul>
+
+      <h2>Deleting your data</h2>
+      <p>
+        Open the LikedSwipe popup and click Clear inside Unliked history to wipe
+        that list. Removing the extension from Chrome deletes everything else it
+        stored.
+      </p>
+    </main>
+  </body>
+</html>
